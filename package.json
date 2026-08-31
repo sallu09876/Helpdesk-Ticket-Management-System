@@ -1,0 +1,18 @@
+{
+  "name": "helpdesk-ticket-management-system",
+  "version": "1.0.0",
+  "description": "This is a complete full-stack Helpdesk Ticket Management System built with the MERN stack (MongoDB, Express, React, Node.js).",
+  "main": "index.js",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
